@@ -1,10 +1,11 @@
-**Sistema de Biblioteca**
-**Trabalho A1 – Programação Orientada a Objetos (Java)**
+**Sistema de Biblioteca usando Programação Orientada a Objetos (Java)**
+3º período – Ciências da Computação
+
 
 Este projeto foi desenvolvido com o objetivo de simular o funcionamento básico de uma biblioteca, permitindo o gerenciamento de livros, usuários, funcionários e empréstimos. A ideia foi criar um sistema simples, mas que aplicasse na prática os principais conceitos estudados na disciplina de Programação Orientada a Objetos.
 
-**Dupla:** Gabriel Magalhães e Pedro Mesquita
-3º período – Ciências da Computação
+
+
 
 ### Funcionalidades do sistema
 
